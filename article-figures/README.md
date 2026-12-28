@@ -1,14 +1,8 @@
 # Article Figures
 
-Article Figures is a general-purpose skill for illustrating articles with editable code. Give it a passage and a style brief, or let it follow the figures already in your publication.
+Article Figures is a general-purpose skill for illustrating articles with editable code. The examples below use the same five subjects and a different style brief for each row.
 
-Look at the glass tubes in the middle column. The first drawing marks the water levels, the second relates the heights to the tube diameters, and the third shows what changes over time. All three help a reader see why the width of the tube matters.
-
-## Three styles, five subjects
-
-Three subagents each drew one row using the same [skill](SKILL.md) and a different style brief. Read down a column to compare the drawings. Select any figure to open its editable SVG.
-
-From left to right, the figures show a converging lens, meshing gears, capillary rise, a movable pulley, and a pinhole camera.
+<a name="three-styles-five-subjects"></a>
 
 <p align="center">
 <a href="examples/technical/lens.svg"><img src="examples/previews/technical-lens.png" width="20%" alt="Technical illustration. Four parallel rays enter a biconvex lens from the left. They bend at both glass surfaces and meet at the marked focus on the optical axis."></a><a href="examples/technical/gears.svg"><img src="examples/previews/technical-gears.png" width="20%" alt="Technical illustration. The 12-tooth pinion at left turns twice clockwise while the meshing 24-tooth gear at right turns once counterclockwise."></a><a href="examples/technical/capillary.svg"><img src="examples/previews/technical-capillary.png" width="20%" alt="Technical illustration. Two open tubes dip into the same reservoir. From the common water level, the concave meniscus rises higher in the narrow tube on the left than in the wide tube on the right."></a><a href="examples/technical/pulley.svg"><img src="examples/previews/technical-pulley.png" width="20%" alt="Technical illustration. One end of the rope is fixed to the ceiling. Pulling up on the other end lifts the pulley with its load. In an ideal system at constant speed, the two upward tensions T balance a weight of 2T."></a><a href="examples/technical/camera.svg"><img src="examples/previews/technical-camera.png" width="20%" alt="Technical illustration. Light travels in straight lines from the ends of an upright arrow through a small opening. The rays cross at the pinhole, so the tip appears at the bottom of the screen and the base appears at the top."></a><br>
@@ -16,16 +10,18 @@ From left to right, the figures show a converging lens, meshing gears, capillary
 <a href="examples/sequence/lens.svg"><img src="examples/previews/sequence-lens.png" width="20%" alt="Step by step. One ray bends as it enters and leaves a biconvex glass lens. Below, a bundle of parallel rays converges at the marked focus on the right."></a><a href="examples/sequence/gears.svg"><img src="examples/previews/sequence-gears.png" width="20%" alt="Step by step. Each mark starts at the top of its gear. After the 12-tooth gear turns clockwise once, the 24-tooth gear has turned counterclockwise halfway. A second clockwise turn completes one full turn of the larger gear."></a><a href="examples/sequence/capillary.svg"><img src="examples/previews/sequence-capillary.png" width="20%" alt="Step by step. Two open glass tubes touch a common water surface. Once immersed, the narrow tube on the left draws water higher than the wider tube. Both menisci curve upward at the walls."></a><a href="examples/sequence/pulley.svg"><img src="examples/previews/sequence-pulley.png" width="20%" alt="Step by step. One end of a rope is fixed to the ceiling. Pulling the free end up by twice the distance h shortens both supporting strands by h and raises the load by h."></a><a href="examples/sequence/camera.svg"><img src="examples/previews/sequence-camera.png" width="20%" alt="Step by step. A ray from the tip of the upright arrow passes through the pinhole to the bottom of the screen. Below, the ray from the base reaches the top. Together they locate the inverted image."></a>
 </p>
 
-### Style briefs, from top to bottom
+## Style briefs, from top to bottom
 
 1. **[Technical illustration](examples/technical/)** — Draw precise outlines on white. Use hatching for cut surfaces, monospaced labels for parts, and vermilion to trace the action.
 2. **[Dimensioned drawing](examples/dimensions/)** — Keep the quantities in proportion. Mark distances in blue so readers can see which measurements explain the result.
 3. **[Step by step](examples/sequence/)** — Keep the viewpoint fixed across two observations. Use a single accent color to show what changes.
 
-## Try it in an article
+## Example
 
-For personal use in Codex, copy the `article-figures` folder to `~/.codex/skills/article-figures/`. Keep [SKILL.md](SKILL.md), [agents](agents/), and [scripts](scripts/) together. The examples are optional.
+Here's how to ask for the [capillary rise diagram](examples/dimensions/capillary.svg) in the second row.
 
-> Use $article-figures to illustrate the paragraph about capillary rise. Put both tubes in the same reservoir so readers can compare the heights directly. Match the other figures in this article. Write the labels and caption in Portuguese.
-
-Specify a language for the figure or let it follow the language of your prompt. This applies to labels, captions, controls, tooltips, and alternative text.
+> Use $article-figures to illustrate capillary rise in two glass tubes standing in the same reservoir. Make the right tube twice as wide as the left and show the water rising half as high.
+>
+> Draw a front view on a white background. Use thin black outlines for the glass and light gray for the water. Reserve blue for dimension lines, arrowheads, and bold sans-serif labels.
+>
+> Mark the inner diameters **d** and **2d** above the tubes. Place the heights **2h** and **h** beside them, measuring both from the reservoir's waterline.
