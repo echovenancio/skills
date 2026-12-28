@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" lang="en"
+     role="img" aria-labelledby="dim-capillary-title dim-capillary-desc">
+  <title id="dim-capillary-title">Capillary rise and tube diameter</title>
+  <desc id="dim-capillary-desc">Two open tubes dip into the same wetting liquid. In the ideal capillary model with the same contact angle, the rise is 2h in the bore of diameter d and h in the bore of diameter 2d.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #15191e; stroke-width: 4.5; fill: none; stroke-linejoin: round }
+      .surface { fill: #e6e9ec }
+      .axis { stroke: #15191e; stroke-width: 2.4; fill: none; stroke-dasharray: 15 6 3 6 }
+      .ext { stroke: #103ed4; stroke-width: 2.4; fill: none }
+      .dim { stroke: #103ed4; stroke-width: 3.5; fill: none; marker-start: url(#capillary-start); marker-end: url(#capillary-end) }
+      text { fill: #103ed4; font: 700 36px Arial, 'Liberation Sans', sans-serif; text-anchor: middle }
+    </style>
+    <marker id="capillary-start" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="0" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 6 18 0V12Z" fill="#103ed4"/>
+    </marker>
+    <marker id="capillary-end" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="18" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M18 6 0 0V12Z" fill="#103ed4"/>
+    </marker>
+    <path id="tube-wall" fill="white" stroke="#15191e" stroke-width="3.5" d="M0 103H11V395H0Z"/>
+  </defs>
+
+  <rect width="600" height="450" fill="white"/>
+  <!-- Inside diameters 72 and 144. Meniscus centers are 176 and 88 above y = 332. -->
+  <path class="surface" d="M36 332H564V430H36Z
+                           M143 136C143 162.67 215 162.67 215 136V340H143Z
+                           M341 204C341 257.33 485 257.33 485 204V340H341Z"/>
+  <path class="edge" d="M36 315V430H564V315
+                        M36 332H132M226 332H330M496 332H564
+                        M143 136C143 162.67 215 162.67 215 136
+                        M341 204C341 257.33 485 257.33 485 204"/>
+  <use xlink:href="#tube-wall" x="132"/>
+  <use xlink:href="#tube-wall" x="215"/>
+  <use xlink:href="#tube-wall" x="330"/>
+  <use xlink:href="#tube-wall" x="485"/>
+  <path class="axis" d="M144 332H214M342 332H484"/>
+
+  <path class="ext" d="M143 94V58M215 94V58M341 94V58M485 94V58"/>
+  <path class="dim" d="M143 68H215"/>
+  <path class="dim" d="M341 68H485"/>
+  <text x="179" y="49">d</text>
+  <text x="413" y="49">2d</text>
+
+  <path class="ext" d="M179 156H65M413 244H545"/>
+  <path class="dim" d="M75 156V332"/>
+  <path class="dim" d="M535 244V332"/>
+  <text x="36" y="257">2h</text>
+  <text x="570" y="301">h</text>
+</svg>

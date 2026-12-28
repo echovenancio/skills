@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="gears-title gears-desc">
+  <title id="gears-title">Two turns of the driver produce one turn of the larger gear</title>
+  <desc id="gears-desc">The 12-tooth pinion at left turns twice clockwise while the meshing 24-tooth gear at right turns once counterclockwise.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #202932; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round }
+      .detail { stroke: #202932; stroke-width: 2; fill: none }
+      .pitch { stroke: #51616c; stroke-width: 1.8; fill: none; stroke-dasharray: 14 5 3 5 }
+      .label { font: 600 30px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #202932; text-anchor: middle }
+    </style>
+    <pattern id="section" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e4ebee"/>
+      <path d="M-1 9 9 -1" stroke="#51616c" stroke-width="1.4"/>
+    </pattern>
+
+    <!-- Involute profiles, 25 degree pressure angle. Each tooth includes its root fillets. -->
+    <path id="pinion-tooth" class="edge" fill="#e4ebee" d="M59.79 -16.02
+      A61.9 61.9 0 0 1 60.91 -11
+      Q61.41 -7.79 64.63 -8.2L72.29 -9.17
+      C72.06 -9.24 80.27 -9.89 92.04 -1.07
+      A92.05 92.05 0 0 1 92.04 1.07
+      C80.27 9.89 72.06 9.24 72.29 9.17
+      L64.63 8.2Q61.41 7.79 60.91 11
+      A61.9 61.9 0 0 1 59.79 16.02"/>
+    <g id="pinion-rim" transform="rotate(0.61)">
+      <circle r="61.7" fill="#e4ebee"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(0)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(30)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(60)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(90)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(120)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(150)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(180)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(210)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(240)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(270)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(300)"/>
+      <use xlink:href="#pinion-tooth" transform="rotate(330)"/>
+    </g>
+    <path id="wheel-tooth" class="edge" fill="#e4ebee" d="M141.08 -18.57
+      A142.3 142.3 0 0 1 141.58 -14.33
+      Q141.87 -11.1 145.11 -11.35L145.29 -11.37
+      C145.08 -11.42 155.72 -11.97 172.44 -1.64
+      A172.45 172.45 0 0 1 172.44 1.64
+      C155.72 11.97 145.08 11.42 145.29 11.37
+      L145.11 11.35Q141.87 11.1 141.58 14.33
+      A142.3 142.3 0 0 1 141.08 18.57"/>
+    <g id="wheel-rim" transform="rotate(7.81)">
+      <circle r="142.1" fill="#e4ebee"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(0)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(15)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(30)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(45)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(60)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(75)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(90)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(105)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(120)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(135)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(150)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(165)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(180)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(195)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(210)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(225)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(240)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(255)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(270)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(285)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(300)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(315)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(330)"/>
+      <use xlink:href="#wheel-tooth" transform="rotate(345)"/>
+    </g>
+
+    <g id="bore">
+      <circle r="26" class="edge" fill="#bbc9d0"/>
+      <circle cy="3.25" r="21" fill="white"/>
+    </g>
+    <g id="shaft">
+      <circle r="41" class="edge" fill="#bbc9d0"/>
+      <circle r="35" fill="white" stroke="#202932" stroke-width="2"/>
+      <circle r="22" class="edge" fill="url(#section)"/>
+      <rect x="-7" y="-28" width="14" height="12" rx="1" fill="#bbc9d0" stroke="#202932" stroke-width="2.5"/>
+      <path class="detail" d="M-12 0H12M0-12V12"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <!-- The pitch circles touch at x = 215.4. -->
+  <g id="driver" transform="translate(135 250)">
+    <use xlink:href="#pinion-rim"/>
+    <circle class="pitch" r="80.4"/>
+    <circle class="detail" r="51"/>
+    <use xlink:href="#shaft" transform="scale(.84)"/>
+  </g>
+
+  <g id="driven" transform="translate(376.2 250)">
+    <use xlink:href="#wheel-rim"/>
+    <circle class="pitch" r="160.8"/>
+    <circle r="130" class="detail"/>
+    <circle r="124" fill="#f5f8f9" stroke="#51616c" stroke-width="1.8"/>
+    <g id="lightening-holes">
+      <use xlink:href="#bore" transform="translate(88 0)"/>
+      <use xlink:href="#bore" transform="rotate(60) translate(88 0) rotate(-60)"/>
+      <use xlink:href="#bore" transform="rotate(120) translate(88 0) rotate(-120)"/>
+      <use xlink:href="#bore" transform="rotate(180) translate(88 0) rotate(-180)"/>
+      <use xlink:href="#bore" transform="rotate(240) translate(88 0) rotate(-240)"/>
+      <use xlink:href="#bore" transform="rotate(300) translate(88 0) rotate(-300)"/>
+    </g>
+    <circle class="detail" r="52"/>
+    <use xlink:href="#shaft"/>
+  </g>
+
+  <g id="rotation">
+    <g transform="translate(135 250)">
+      <path d="M-112.05 -30.02A116 116 0 0 1 50.17 -104.59" stroke="#d93d1b" stroke-width="6" fill="none"/>
+      <path d="M40.9 -95.62 68.18 -93.85 50.34 -117.69 50.17 -104.59Z" fill="#d93d1b"/>
+    </g>
+    <g transform="translate(376.2 250)">
+      <path d="M187.39 -50.21A194 194 0 0 0 -107.92 -161.21" stroke="#d93d1b" stroke-width="6" fill="none"/>
+      <path d="M-97.31 -153.8 -124.7 -148.61 -110.14 -174.08 -107.92 -161.21Z" fill="#d93d1b"/>
+    </g>
+    <text x="135" y="107" class="label">2 turns</text>
+    <text x="376.2" y="36" class="label">1 turn</text>
+  </g>
+</svg>

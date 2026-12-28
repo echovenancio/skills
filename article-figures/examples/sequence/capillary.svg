@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="capillary-title capillary-desc">
+  <title id="capillary-title">Capillary rise from first contact to equilibrium</title>
+  <desc id="capillary-desc">Two open glass tubes touch a common water surface. Once immersed, the narrow tube on the left draws water higher than the wider tube. Both menisci curve upward at the walls.</desc>
+  <defs>
+    <style>
+      text { font: 600 33px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #253036 }
+      .body { stroke: #253036; stroke-width: 4; stroke-linejoin: round; fill: #e9eef0 }
+      .action { stroke: #007168; stroke-width: 5; stroke-linejoin: round; fill: none }
+      .ink { fill: #007168 }
+      .water { fill: #bfe8e3 }
+    </style>
+    <g id="tank">
+      <path class="water" d="M27 290H263V397H27Z"/>
+      <path class="body" d="M18 250H28V396H262V250H272V407H18Z"/>
+    </g>
+    <g id="tubes">
+      <path class="body" d="M65 78H74V290H65ZM104 78H113V290H104Z
+        M159 78H168V290H159ZM232 78H241V290H232Z"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <g>
+    <text x="145" y="46">At contact</text>
+    <use xlink:href="#tank"/>
+    <path class="action" d="M28 290H262"/>
+    <use xlink:href="#tubes"/>
+  </g>
+
+  <g transform="translate(310)">
+    <text x="145" y="46">At rest</text>
+    <use xlink:href="#tank"/>
+    <path class="water" d="M74 292V144Q89 169 104 144V292ZM168 292V201Q200 249 232 201V292Z"/>
+    <path class="action" d="M28 290H65M113 290H159M241 290H262
+      M74 144Q89 169 104 144M168 201Q200 249 232 201"/>
+    <path d="M74 290H104M168 290H232" stroke="#007168" stroke-width="3" stroke-dasharray="7 5"/>
+    <use xlink:href="#tubes" y="34"/>
+  </g>
+</svg>

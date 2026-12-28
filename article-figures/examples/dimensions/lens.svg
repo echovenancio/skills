@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" lang="en"
+     role="img" aria-labelledby="dim-lens-title dim-lens-desc">
+  <title id="dim-lens-title">A thin lens with a focal length of 50 mm</title>
+  <desc id="dim-lens-desc">Parallel rays from the left converge at F. The focal length is measured from the principal plane through the center of the thin lens to F on the optical axis.</desc>
+  <defs>
+    <style>
+      .object { stroke: #15191e; stroke-width: 4.5; fill: #e6e9ec; stroke-linejoin: round }
+      .edge { stroke: #15191e; stroke-width: 4.5; fill: none; stroke-linejoin: round }
+      .ink { fill: #15191e }
+      .axis { stroke: #15191e; stroke-width: 2.4; fill: none; stroke-dasharray: 15 6 3 6 }
+      .ext { stroke: #103ed4; stroke-width: 2.4; fill: none }
+      .dim { stroke: #103ed4; stroke-width: 3.5; fill: none; marker-start: url(#lens-start); marker-end: url(#lens-end) }
+      text { fill: #103ed4; font: 700 36px Arial, 'Liberation Sans', sans-serif; text-anchor: middle }
+    </style>
+    <marker id="lens-start" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="0" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 6 18 0V12Z" fill="#103ed4"/>
+    </marker>
+    <marker id="lens-end" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="18" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M18 6 0 0V12Z" fill="#103ed4"/>
+    </marker>
+    <path id="ray-head" class="ink" d="M95 -10 124 0 95 10Z"/>
+  </defs>
+
+  <rect width="600" height="450" fill="white"/>
+  <!-- The thin-lens model bends each ray at the central plane x = 215. -->
+  <path class="object" d="M215 32Q153 188 215 344Q277 188 215 32Z"/>
+  <path class="axis" d="M215 32V344"/>
+  <g class="edge">
+    <path d="M24 78H215L575 222"/>
+    <path d="M24 133H215L575 205"/>
+    <path d="M24 188H575"/>
+    <path d="M24 243H215L575 171"/>
+    <path d="M24 298H215L575 154"/>
+  </g>
+  <use xlink:href="#ray-head" y="78"/>
+  <use xlink:href="#ray-head" y="133"/>
+  <use xlink:href="#ray-head" y="188"/>
+  <use xlink:href="#ray-head" y="243"/>
+  <use xlink:href="#ray-head" y="298"/>
+  <circle class="ink" cx="490" cy="188" r="10"/>
+  <text x="490" y="152" style="fill:#15191e">F</text>
+
+  <!-- 275 drawing units at 5.5 units per millimeter. -->
+  <path class="ext" d="M215 352V410M490 207V410"/>
+  <path class="dim" d="M215 400H490"/>
+  <text x="352.5" y="379">f = 50 mm</text>
+</svg>

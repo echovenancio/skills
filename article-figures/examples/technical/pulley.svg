@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="pulley-title pulley-desc">
+  <title id="pulley-title">A single movable pulley</title>
+  <desc id="pulley-desc">One end of the rope is fixed to the ceiling. Pulling up on the other end lifts the pulley with its load. In an ideal system at constant speed, the two upward tensions T balance a weight of 2T.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #202932; stroke-width: 4; stroke-linejoin: round }
+      .detail { stroke: #202932; stroke-width: 2; fill: none }
+      .force { stroke: #d93d1b; stroke-width: 6; fill: none }
+      .label { font: 600 34px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #202932; text-anchor: middle }
+    </style>
+    <pattern id="section" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e4ebee"/>
+      <path d="M-1 9 9 -1" stroke="#51616c" stroke-width="1.4"/>
+    </pattern>
+    <path id="arrow" d="M0 0 11 27 0 23 -11 27Z" fill="#d93d1b"/>
+    <path id="rope" d="M188 75V197A112 112 0 0 0 412 197V56"/>
+    <g id="opening" transform="translate(0 -16) scale(.8)">
+      <path d="M-44 -61Q0 -89 44 -61Q53 -55 45 -47L24 -27Q20 -23 14 -26Q0 -33 -14 -26Q-20 -23 -24 -27L-45 -47Q-53 -55 -44 -61Z"
+            fill="white" class="edge"/>
+      <path d="M-45 -54Q0 -81 45 -54" fill="none" stroke="#bbc9d0" stroke-width="5"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <g id="anchor">
+    <path d="M76 23H300V46H76" fill="url(#section)"/>
+    <path d="M76 46H300" stroke="#202932" stroke-width="5"/>
+    <path d="M188 46V65" stroke="#202932" stroke-width="12"/>
+    <rect x="168" y="47" width="40" height="8" class="detail"/>
+    <circle cx="188" cy="76" r="15" class="edge" fill="#bbc9d0"/>
+    <circle cx="188" cy="76" r="7" fill="white" stroke="#202932" stroke-width="2"/>
+  </g>
+
+  <g id="supporting-rope" fill="none">
+    <use xlink:href="#rope" stroke="#202932" stroke-width="16"/>
+    <use xlink:href="#rope" stroke="#e4ebee" stroke-width="9"/>
+    <use xlink:href="#rope" stroke="#51616c" stroke-width="8" stroke-dasharray="1.7 7"/>
+    <rect x="177" y="94" width="22" height="23" rx="3" class="edge" fill="#bbc9d0"/>
+    <path d="M179 101H197M179 109H197" class="detail"/>
+    <rect x="401" y="50" width="22" height="24" rx="3" class="edge" fill="#bbc9d0"/>
+    <path d="M402 58H422M402 66H422" class="detail"/>
+  </g>
+
+  <g id="moving-sheave" transform="translate(300 197)">
+    <circle r="104" class="edge" fill="#bbc9d0"/>
+    <circle r="94" class="edge" fill="#e4ebee"/>
+    <circle r="86" class="detail"/>
+    <use xlink:href="#opening"/>
+    <use xlink:href="#opening" transform="rotate(120)"/>
+    <use xlink:href="#opening" transform="rotate(240)"/>
+  </g>
+  <g id="hanger">
+    <path d="M271 197A29 29 0 0 1 329 197L317 318V338H283V318Z" class="edge" fill="#bbc9d0"/>
+    <path d="M276 201L288 320V333H299V201Z" fill="#e4ebee"/>
+    <circle cx="300" cy="197" r="20" class="edge" fill="url(#section)"/>
+    <path class="detail" d="M289 197H311M300 186V208"/>
+    <path d="M283 320H317" class="detail"/>
+    <rect x="266" y="333" width="68" height="16" rx="2" class="edge" fill="#bbc9d0"/>
+  </g>
+  <g id="load">
+    <path d="M233 349H367L389 404V423H211V404Z" class="edge" fill="#e4ebee"/>
+    <path d="M342 351H366L387 405H353Z" fill="#bbc9d0"/>
+    <path d="M213 406H387V421H213Z" fill="url(#section)"/>
+    <path d="M211 405H389M252 351L237 405M344 351L354 405" class="detail"/>
+  </g>
+
+  <g id="forces">
+    <path d="M140 182V116M460 109V43M460 250V404" class="force"/>
+    <use xlink:href="#arrow" x="140" y="94"/>
+    <use xlink:href="#arrow" x="460" y="21"/>
+    <use xlink:href="#arrow" transform="translate(460 426) rotate(180)"/>
+    <text x="107" y="149" class="label">T</text>
+    <text x="496" y="77" class="label">T</text>
+    <text x="507" y="350" class="label">2T</text>
+  </g>
+</svg>

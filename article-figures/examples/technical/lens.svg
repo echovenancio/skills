@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="lens-title lens-desc">
+  <title id="lens-title">Focusing parallel rays</title>
+  <desc id="lens-desc">Four parallel rays enter a biconvex lens from the left. They bend at both glass surfaces and meet at the marked focus on the optical axis.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #202932; stroke-width: 4; stroke-linejoin: round }
+      .detail { stroke: #202932; stroke-width: 2; fill: none }
+      .ray { stroke: #d93d1b; stroke-width: 4.5; fill: none; stroke-linejoin: round }
+      .label { font: 600 28px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #202932 }
+    </style>
+    <pattern id="section" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e4ebee"/>
+      <path d="M-1 9 9 -1" stroke="#51616c" stroke-width="1.4"/>
+    </pattern>
+    <g id="mount">
+      <path d="M187 30H301L309 38V70H268.3L262.9 57H229.1L223.7 70H183V34Z"
+            class="edge" fill="url(#section)"/>
+      <path d="M183 42H309M196 42V70M295 42V70" class="detail"/>
+      <path d="M211 30H281" stroke="#202932" stroke-width="6"/>
+    </g>
+    <path id="arrow" d="M-13 -9 12 0 -13 9 -9 0Z" fill="#d93d1b"/>
+    <!-- Entry and exit points on the aspheric surfaces, mirrored about the axis. -->
+    <g id="upper-rays">
+      <path d="M23 93H214.67L280.76 102.23 574 262.07M23 181H189.6L303.42 187.85 574 237.47" class="ray"/>
+      <use xlink:href="#arrow" x="118" y="93"/>
+      <use xlink:href="#arrow" x="118" y="181"/>
+      <use xlink:href="#arrow" transform="translate(386 159.59) rotate(28.59)"/>
+      <use xlink:href="#arrow" transform="translate(386 203) rotate(10.39)"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <g id="glass">
+    <path class="edge" fill="#e4ebee" d="M229.1 57
+      C217.33 85 206.49 113 198.58 141S186 197 186 225
+      C186 253 190.67 281 198.58 309S217.33 365 229.1 393
+      H262.9C274.67 365 285.51 337 293.42 309S306 253 306 225
+      C306 197 301.33 169 293.42 141S274.67 85 262.9 57Z"/>
+    <path fill="#bbc9d0" d="M261 59Q313 225 261 391
+      C284 335 304 280 304 225S284 115 261 59Z"/>
+    <path d="M237 70C218 124 200 174 200 225S218 326 237 380" stroke="white" stroke-width="9" fill="none"/>
+    <path d="M246 70V380" stroke="#85949d" stroke-width="1.5" stroke-dasharray="18 6 3 6"/>
+    <use xlink:href="#mount"/>
+    <use xlink:href="#mount" transform="translate(0 450) scale(1 -1)"/>
+  </g>
+  <path d="M23 225H577" stroke="#51616c" stroke-width="2" stroke-dasharray="21 7 4 7"/>
+  <use xlink:href="#upper-rays"/>
+  <use xlink:href="#upper-rays" transform="translate(0 450) scale(1 -1)"/>
+
+  <g id="callouts">
+    <circle cx="506" cy="225" r="10" fill="#202932" stroke="white" stroke-width="3"/>
+    <path d="M506 140V208M274 365H320L347 392H383" class="detail"/>
+    <circle cx="274" cy="365" r="4.5" fill="#202932"/>
+    <text x="88" y="67" class="label" text-anchor="middle">Parallel</text>
+    <text x="506" y="127" class="label" text-anchor="middle">Focus</text>
+    <text x="396" y="400" class="label">Lens</text>
+  </g>
+</svg>

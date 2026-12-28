@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="lens-title lens-desc">
+  <title id="lens-title">From a single ray to a focus</title>
+  <desc id="lens-desc">One ray bends as it enters and leaves a biconvex glass lens. Below, a bundle of parallel rays converges at the marked focus on the right.</desc>
+  <defs>
+    <style>
+      text { font: 600 33px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #253036 }
+      .body { stroke: #253036; stroke-width: 4; stroke-linejoin: round; fill: #e9eef0 }
+      .action { stroke: #007168; stroke-width: 5; stroke-linejoin: round; fill: none }
+      .ink { fill: #007168 }
+      .axis { fill: none; stroke: #657175; stroke-width: 2.5; stroke-dasharray: 12 8 }
+    </style>
+    <g id="lens">
+      <path class="body" d="M243 -91Q207 0 243 91H262.2
+        C272.75 60.67 281 30.33 281 0S272.75 -60.67 262.2 -91Z"/>
+      <path class="axis" d="M28 0H572"/>
+    </g>
+    <path id="tip" class="ink" d="M-10 -10L13 0L-10 10L-6 0Z"/>
+    <!-- The two bends lie on aspheric surfaces for a glass index of 1.5. -->
+    <g id="ray">
+      <path class="action" d="M28 -64H233.9L271.79 -60.52L475 0L572 28.89"/>
+      <use xlink:href="#tip" x="126" y="-64"/>
+    </g>
+    <g id="inner">
+      <path class="action" d="M28 -32H227.23L278.62 -29.62L475 0L572 14.63"/>
+      <use xlink:href="#tip" x="126" y="-32"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <g transform="translate(0 110)">
+    <use xlink:href="#lens"/>
+    <use xlink:href="#ray"/>
+    <text x="115" y="-16">One ray</text>
+  </g>
+
+  <g transform="translate(0 340)">
+    <use xlink:href="#lens"/>
+    <use xlink:href="#ray"/>
+    <use xlink:href="#inner"/>
+    <use xlink:href="#ray" transform="scale(1 -1)"/>
+    <use xlink:href="#inner" transform="scale(1 -1)"/>
+    <circle cx="475" r="10" class="ink" stroke="white" stroke-width="3"/>
+    <path d="M475 -48V-17" stroke="#253036" stroke-width="3"/>
+    <text x="475" y="-60">Focus</text>
+  </g>
+</svg>

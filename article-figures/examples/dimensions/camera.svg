@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" lang="en"
+     role="img" aria-labelledby="dim-camera-title dim-camera-desc">
+  <title id="dim-camera-title">Object and image size in a pinhole camera</title>
+  <desc id="dim-camera-desc">An upright arrow of height H stands 2d from the pinhole. Light travels in straight lines through the opening. A screen at distance d receives an inverted arrow of height H/2.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #15191e; stroke-width: 4.5; fill: none; stroke-linejoin: round }
+      .ink { fill: #15191e }
+      .surface { fill: #e6e9ec }
+      .ext { stroke: #103ed4; stroke-width: 2.4; fill: none }
+      .dim { stroke: #103ed4; stroke-width: 3.5; fill: none; marker-start: url(#camera-start); marker-end: url(#camera-end) }
+      text { fill: #103ed4; font: 700 36px Arial, 'Liberation Sans', sans-serif; text-anchor: middle }
+    </style>
+    <marker id="camera-start" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="0" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 6 18 0V12Z" fill="#103ed4"/>
+    </marker>
+    <marker id="camera-end" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="18" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M18 6 0 0V12Z" fill="#103ed4"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="450" fill="white"/>
+  <!-- From x = 115 to x = 355 is twice the screen distance of 120. -->
+  <path class="surface" d="M355 84H475V353H355Z"/>
+  <path class="edge" d="M355 216V84H475V353H355V236"/>
+  <path class="edge" d="M115 58 475 310M115 226H475"/>
+
+  <!-- The image is the object scaled by -1/2 about the pinhole. -->
+  <path class="ink" d="M115 58 83 104H105V226H125V104H147Z"/>
+  <path class="ink" d="M475 310 459 287H470V226H480V287H491Z"/>
+
+  <path class="ext" d="M104 58H54M103 226H54M490 226H524M494 310H524"/>
+  <path class="dim" d="M64 58V226"/>
+  <path class="dim" d="M514 226V310"/>
+  <text x="31" y="155">H</text>
+  <text x="556" y="281">H/2</text>
+
+  <path class="ext" d="M115 237V422M355 362V422M475 362V422"/>
+  <path class="dim" d="M115 412H355"/>
+  <path class="dim" d="M355 412H475"/>
+  <text x="235" y="393">2d</text>
+  <text x="415" y="393">d</text>
+</svg>

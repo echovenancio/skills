@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" lang="en"
+     role="img" aria-labelledby="dim-gears-title dim-gears-desc">
+  <title id="dim-gears-title">A two-to-one gear reduction</title>
+  <desc id="dim-gears-desc">The pitch diameters of the 12-tooth and 24-tooth gears are 30 mm and 60 mm respectively. The smaller gear turns twice clockwise while the larger turns once counterclockwise. The blue dash-dot pitch circles touch.</desc>
+  <defs>
+    <style>
+      .object { stroke: #15191e; stroke-width: 4.5; fill: #e6e9ec; stroke-linejoin: round }
+      .ink { fill: #15191e }
+      .surface { fill: #e6e9ec }
+      .dim { stroke: #103ed4; stroke-width: 3.5; fill: none; marker-start: url(#gears-start); marker-end: url(#gears-end) }
+      text { fill: #103ed4; font: 700 32px Arial, 'Liberation Sans', sans-serif; text-anchor: middle }
+      .pitch { fill: none; stroke: #103ed4; stroke-width: 3.5; stroke-dasharray: 18 6 3 6 }
+    </style>
+    <marker id="gears-start" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="0" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 6 18 0V12Z" fill="#103ed4"/>
+    </marker>
+    <marker id="gears-end" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="18" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M18 6 0 0V12Z" fill="#103ed4"/>
+    </marker>
+    <!-- Involute tooth profiles, pressure angle 25 degrees, module 2.5 mm. -->
+    <path class="object" id="profile-12"
+          d="M64.234 -17.211A66.5 66.5 0 0 1 65.175 -13.21Q65.641 -10.652 68.208 -11.069L75.147 -12.195
+             C75.147 -12.195 76.078 -12.343 77.92 -12.141
+             C79.761 -11.939 82.513 -11.381 85.954 -10.008
+             C89.396 -8.636 93.526 -6.444 97.952 -3.081
+             A98 98 0 0 1 97.952 3.081
+             C93.526 6.444 89.396 8.636 85.954 10.008
+             C82.513 11.381 79.761 11.939 77.92 12.141
+             C76.078 12.343 75.147 12.195 75.147 12.195
+             L68.208 11.069Q65.641 10.652 65.175 13.21
+             A66.5 66.5 0 0 1 64.234 17.211"/>
+    <path class="object" id="profile-24"
+          d="M149.212 -19.644A150.5 150.5 0 0 1 149.665 -15.832Q149.815 -14.34 151.308 -14.483L151.567 -14.507
+             C151.567 -14.507 152.785 -14.622 155.185 -14.326
+             C157.585 -14.03 161.166 -13.319 165.724 -11.701
+             C170.281 -10.083 175.814 -7.555 181.962 -3.705
+             A182 182 0 0 1 181.962 3.705
+             C175.814 7.555 170.281 10.083 165.724 11.701
+             C161.166 13.319 157.585 14.03 155.185 14.326
+             C152.785 14.622 151.567 14.507 151.567 14.507
+             L151.308 14.483Q149.815 14.34 149.665 15.832
+             A150.5 150.5 0 0 1 149.212 19.644"/>
+    <g id="quadrant-12">
+      <use xlink:href="#profile-12" transform="rotate(0)"/>
+      <use xlink:href="#profile-12" transform="rotate(30)"/>
+      <use xlink:href="#profile-12" transform="rotate(60)"/>
+    </g>
+    <g id="outline-12">
+      <circle class="surface" r="66.5"/>
+      <use xlink:href="#quadrant-12"/>
+      <use xlink:href="#quadrant-12" transform="rotate(90)"/>
+      <use xlink:href="#quadrant-12" transform="rotate(180)"/>
+      <use xlink:href="#quadrant-12" transform="rotate(270)"/>
+    </g>
+    <g id="quadrant-24">
+      <use xlink:href="#profile-24" transform="rotate(0)"/>
+      <use xlink:href="#profile-24" transform="rotate(15)"/>
+      <use xlink:href="#profile-24" transform="rotate(30)"/>
+      <use xlink:href="#profile-24" transform="rotate(45)"/>
+      <use xlink:href="#profile-24" transform="rotate(60)"/>
+      <use xlink:href="#profile-24" transform="rotate(75)"/>
+    </g>
+    <g id="outline-24">
+      <circle class="surface" r="150.5"/>
+      <use xlink:href="#quadrant-24"/>
+      <use xlink:href="#quadrant-24" transform="rotate(90)"/>
+      <use xlink:href="#quadrant-24" transform="rotate(180)"/>
+      <use xlink:href="#quadrant-24" transform="rotate(270)"/>
+    </g>
+  </defs>
+
+  <rect width="600" height="450" fill="white"/>
+  <!-- Pitch radii 84 and 168, drawn at 5.6 units per mm. -->
+  <g transform="translate(126 240)">
+    <use xlink:href="#outline-12"/>
+    <circle class="pitch" r="84"/>
+    <path class="dim" d="M-84 0H84"/>
+    <text y="-10" textLength="98" lengthAdjust="spacingAndGlyphs">Ø30<tspan font-size="23"> mm</tspan></text>
+    <path class="ink" transform="rotate(-18)" d="M-90.529 -98.795A134 134 0 0 1 90.529 -98.795L98.636 -107.642 109.945 -75.578 77.017 -84.05 85.124 -92.897A126 126 0 0 0 -85.124 -92.897Z"/>
+  </g>
+  <g transform="translate(378 240)">
+    <use xlink:href="#outline-24" transform="rotate(7.5)"/>
+    <circle class="pitch" r="168"/>
+    <path class="dim" d="M-168 0H168"/>
+    <text y="-10" textLength="98" lengthAdjust="spacingAndGlyphs">Ø60<tspan font-size="23"> mm</tspan></text>
+    <path class="ink" transform="rotate(15) scale(-1 1)" d="M-122.745 -175.299A214 214 0 0 1 122.745 -175.299L129.628 -185.128 145.026 -154.815 111.274 -158.915 118.157 -168.745A206 206 0 0 0 -118.157 -168.745Z"/>
+  </g>
+</svg>

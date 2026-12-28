@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="camera-title camera-desc">
+  <title id="camera-title">How a pinhole inverts an image</title>
+  <desc id="camera-desc">A ray from the tip of the upright arrow passes through the pinhole to the bottom of the screen. Below, the ray from the base reaches the top. Together they locate the inverted image.</desc>
+  <defs>
+    <style>
+      text { font: 600 33px Arial, "Liberation Sans", sans-serif; text-anchor: middle; fill: #253036 }
+      .body { stroke: #253036; stroke-width: 4; stroke-linejoin: round; fill: #e9eef0 }
+      .action { stroke: #007168; stroke-width: 5; stroke-linejoin: round; fill: none }
+      .ink { fill: #007168 }
+      .ray { fill: none; stroke: #007168; stroke-width: 4 }
+    </style>
+    <g id="camera">
+      <path class="body" d="M292 -8V-98H565V98H292V8H304V86H543V-86H304V-8Z"/>
+      <path d="M53 75V-49" stroke="#253036" stroke-width="10"/>
+      <path d="M53 -75L35 -39H71Z" fill="#253036"/>
+    </g>
+    <g id="top-ray">
+      <path class="ray" d="M53 -75L543 75"/>
+      <path class="ink" d="M-11 -9L12 0L-11 9L-7 0Z" transform="translate(192 -32.45) rotate(17.02)"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <!-- The distance from object to opening equals the distance from opening to screen. -->
+  <g transform="translate(0 112)">
+    <use xlink:href="#camera"/>
+    <use xlink:href="#top-ray"/>
+    <circle cx="543" cy="75" r="8" class="ink"/>
+    <text x="135" y="34">Object</text>
+  </g>
+
+  <g transform="translate(0 338)">
+    <use xlink:href="#camera"/>
+    <use xlink:href="#top-ray"/>
+    <use xlink:href="#top-ray" transform="scale(1 -1)"/>
+    <path d="M543 -75V49" stroke="#007168" stroke-width="10"/>
+    <path class="ink" d="M543 75L526 39H560Z"/>
+    <text x="459" y="10" class="ink">Image</text>
+  </g>
+</svg>

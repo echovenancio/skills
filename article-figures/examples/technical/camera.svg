@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="camera-title camera-desc">
+  <title id="camera-title">Image inversion in a pinhole camera</title>
+  <desc id="camera-desc">Light travels in straight lines from the ends of an upright arrow through a small opening. The rays cross at the pinhole, so the tip appears at the bottom of the screen and the base appears at the top.</desc>
+  <defs>
+    <style>
+      .edge { stroke: #202932; stroke-width: 4; stroke-linejoin: round }
+      .detail { stroke: #202932; stroke-width: 2; fill: none }
+      .label { font: 600 28px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #202932; text-anchor: middle }
+    </style>
+    <pattern id="section" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e4ebee"/>
+      <path d="M-1 9 9 -1" stroke="#51616c" stroke-width="1.4"/>
+    </pattern>
+    <g id="housing-half">
+      <path d="M285 171V60L294 51H573V71H315V171Z" fill="url(#section)" class="edge"/>
+      <path d="M296 171H308V201L304 219H300L296 201Z" fill="#202932"/>
+      <path d="M279 142H292V191H279Z" class="edge" fill="#bbc9d0"/>
+      <path d="M315 87H285M285 95H315M280 151H292M280 182H292" class="detail"/>
+      <path d="M494 71H534V85H494Z" class="edge" fill="#bbc9d0"/>
+    </g>
+    <g id="subject">
+      <path d="M0 -116 32 -46H13V116H-13V-46H-32Z" class="edge" fill="#202932"/>
+      <path d="M-6 -47V105" stroke="#bbc9d0" stroke-width="3"/>
+    </g>
+    <path id="ray-arrow" d="M-13 -9 12 0 -13 9 -9 0Z" fill="#d93d1b"/>
+    <g id="tip-ray">
+      <path d="M90 109 514 341" stroke="#d93d1b" stroke-width="5"/>
+      <use xlink:href="#ray-arrow" transform="translate(196 167) rotate(28.686)"/>
+      <use xlink:href="#ray-arrow" transform="translate(408 283) rotate(28.686)"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="white"/>
+
+  <g id="cutaway">
+    <rect x="302" y="69" width="266" height="312" fill="#eef3f5"/>
+    <path d="M558 71H573V379H558Z" class="edge" fill="url(#section)"/>
+    <path d="M510 80H518V370H510Z" fill="#bbc9d0" stroke="#202932" stroke-width="2"/>
+    <use xlink:href="#housing-half"/>
+    <use xlink:href="#housing-half" transform="translate(0 450) scale(1 -1)"/>
+  </g>
+  <path d="M35 225H548" stroke="#51616c" stroke-width="2" stroke-dasharray="21 7 4 7"/>
+
+  <!-- Endpoints are symmetric about the pinhole at (302, 225). -->
+  <use xlink:href="#subject" transform="translate(90 225)"/>
+  <use xlink:href="#subject" transform="translate(514 225) rotate(180)"/>
+  <use xlink:href="#tip-ray"/>
+  <use xlink:href="#tip-ray" transform="translate(0 450) scale(1 -1)"/>
+
+  <g id="callouts">
+    <path d="M209 119V126L299 216" class="detail"/>
+    <circle cx="299" cy="216" r="3" fill="#202932"/>
+    <text x="90" y="66" class="label">Object</text>
+    <text x="209" y="106" class="label">Pinhole</text>
+    <text x="514" y="433" class="label">Image</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="600" height="450" viewBox="0 0 600 450" lang="en"
+     role="img" aria-labelledby="dim-pulley-title dim-pulley-desc">
+  <title id="dim-pulley-title">Distance traveled with a single movable pulley</title>
+  <desc id="dim-pulley-desc">The rope is anchored at the upper left. Dashed outlines show the starting position. Pulling the free right end upward by 2h raises the pulley and its load by h because two vertical strands support the wheel.</desc>
+  <defs>
+    <style>
+      .object { stroke: #15191e; stroke-width: 4.5; fill: #e6e9ec; stroke-linejoin: round }
+      .edge { stroke: #15191e; stroke-width: 4.5; fill: none; stroke-linejoin: round }
+      .ink { fill: #15191e }
+      .ext { stroke: #103ed4; stroke-width: 2.4; fill: none }
+      .dim { stroke: #103ed4; stroke-width: 3.5; fill: none; marker-start: url(#pulley-start); marker-end: url(#pulley-end) }
+      text { fill: #103ed4; font: 700 36px Arial, 'Liberation Sans', sans-serif; text-anchor: middle }
+      .outline-hub { fill: white; stroke: #15191e; stroke-width: 5 }
+    </style>
+    <marker id="pulley-start" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="0" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 6 18 0V12Z" fill="#103ed4"/>
+    </marker>
+    <marker id="pulley-end" viewBox="0 0 18 12" markerWidth="18" markerHeight="12"
+            refX="18" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M18 6 0 0V12Z" fill="#103ed4"/>
+    </marker>
+  </defs>
+
+  <rect width="600" height="450" fill="white"/>
+  <!-- The left span shortens by h while the right span lengthens by h. -->
+  <path class="object" d="M93 27H319V48H93Z"/>
+  <g stroke="#818991" stroke-width="3.6" stroke-dasharray="11 7" fill="none">
+    <path d="M211 163V251A75 75 0 0 0 361 251V203"/>
+    <circle cx="286" cy="251" r="67"/>
+    <path d="M286 318V352M222 352H350V405H222Z"/>
+  </g>
+  <path d="M349 203H373" stroke="#818991" stroke-width="6"/>
+
+  <!-- The lower wheel and load move together by 88, the free end moves by 176. -->
+  <path d="M211 48V163A75 75 0 0 0 361 163V55" fill="none" stroke="#15191e" stroke-width="7"/>
+  <path class="ink" d="M345 58 361 27 377 58Z"/>
+  <circle class="ink" cx="211" cy="48" r="9"/>
+  <circle class="object" cx="286" cy="163" r="67"/>
+  <path class="edge" d="M286 163V264"/>
+  <circle class="outline-hub" cx="286" cy="163" r="13"/>
+  <path class="object" d="M222 264H350V317H222Z"/>
+  <path class="ink" d="M168 330 181 356H171V390H165V356H155Z"/>
+
+  <path class="ext" d="M210 317H97M210 405H97M373 27H485M385 203H485"/>
+  <path class="dim" d="M107 317V405"/>
+  <path class="dim" d="M475 27V203"/>
+  <text x="72" y="374">h</text>
+  <text x="520" y="128">2h</text>
+</svg>
