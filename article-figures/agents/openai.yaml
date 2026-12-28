@@ -1,0 +1,4 @@
+interface:
+  display_name: "Article Figures"
+  short_description: "Draw and review figures in the current project style"
+  default_prompt: "Use $article-figures to illustrate the main idea of this passage in code, following the project style and my requested language or, by default, the language of my prompt."
