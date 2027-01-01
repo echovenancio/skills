@@ -1,0 +1,4 @@
+interface:
+  display_name: "Critical Validation"
+  short_description: "Challenge completion claims with targeted checks"
+  default_prompt: "Use $critical-validation to audit this delivery against the original requirements without changing it."

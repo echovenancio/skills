@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Integrity"
+  short_description: "Preserve scope and define acceptance criteria"
+  default_prompt: "Use $requirements-integrity to identify the commitments in this request and define checks for each one."
